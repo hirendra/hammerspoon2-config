@@ -67,6 +67,13 @@ stay off; nothing else is affected.
 | [CHANGELOG.md](CHANGELOG.md) | What changed in each version |
 | [docs/THAW.md](docs/THAW.md) | How the Hyper+' menu-bar grid talks to Thaw |
 
+## How it was built
+
+Everything here was done using AI coding agents,
+[Claude](https://www.anthropic.com/claude) and [Codex](https://openai.com/codex): the
+rewrite from Hammerspoon 1's Lua, the code, the Spoons, the tests and this
+documentation.
+
 ## Licence
 
 [MIT](LICENSE). Copy it, change it, make it yours.

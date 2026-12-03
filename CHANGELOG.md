@@ -3,6 +3,10 @@
 Each version is a git tag. New features bump the minor version; fixes and removals
 bump the patch.
 
+## 1.25.5 — 2026-12-03
+
+- The README says how it was built: everything was done using Claude and Codex.
+
 ## 1.25.4 — 2026-12-03
 
 - The README says the repository is public, how it is published, and that it is
