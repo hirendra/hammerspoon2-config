@@ -1,0 +1,6 @@
+{
+  "name": "FadeLogo",
+  "author": "Hammerspoon 2 config",
+  "version": "1.0.0",
+  "description": "Fades and zooms the Hammerspoon 2 app icon at config startup."
+}

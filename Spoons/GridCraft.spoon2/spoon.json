@@ -1,0 +1,8 @@
+{
+  "name": "GridCraft",
+  "author": "Micah R Ledbetter; Hammerspoon 2 port",
+  "version": "2.1.0",
+  "description": "Canvas-based action grids inspired by StarCraft II Grid Hotkeys.",
+  "homepage": "https://github.com/mrled/GridCraft",
+  "license": "MIT"
+}

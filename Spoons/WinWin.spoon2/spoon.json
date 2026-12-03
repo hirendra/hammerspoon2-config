@@ -1,0 +1,8 @@
+{
+  "name": "WinWin",
+  "author": "ashfinal <ashfinal@gmail.com>; Hammerspoon 2 port",
+  "version": "2.1.0",
+  "description": "Incremental window move/resize with undo history, cursor centering, and the Hyper+R action grid.",
+  "homepage": "https://github.com/Hammerspoon/Spoons",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

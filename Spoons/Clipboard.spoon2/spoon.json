@@ -1,0 +1,7 @@
+{
+  "name": "Clipboard",
+  "author": "Hiren <2035323+hirendra@users.noreply.github.com>",
+  "version": "1.0.0",
+  "description": "Clipboard history as a GridCraft grid: one key per entry copies it again; the last row clears the history.",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

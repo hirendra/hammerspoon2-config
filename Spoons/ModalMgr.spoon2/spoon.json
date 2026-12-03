@@ -1,0 +1,8 @@
+{
+  "name": "ModalMgr",
+  "author": "ashfinal <ashfinal@gmail.com>; Hammerspoon 2 port",
+  "version": "2.1.1",
+  "description": "Guarded Super-key supervisor plus native modal hotkey groups. Not a Lua API compatibility shim.",
+  "homepage": "https://github.com/Hammerspoon/Spoons",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

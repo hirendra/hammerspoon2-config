@@ -1,0 +1,8 @@
+{
+  "name": "Layouts",
+  "author": "Hiren Hindocha <2035323+hirendra@users.noreply.github.com>; Hammerspoon 2 port",
+  "version": "2.1.0",
+  "description": "Save, restore and delete named window layouts from a Hyper+8 grid.",
+  "homepage": "https://github.com/Hammerspoon/Spoons",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

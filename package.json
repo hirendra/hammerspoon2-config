@@ -1,0 +1,13 @@
+{
+  "name": "hammerspoon2-config",
+  "version": "1.25.3",
+  "private": true,
+  "description": "Personal Hammerspoon 2 configuration. Symlinked from ~/.config/Hammerspoon2. Run `npm test` for the config suite and `npm run bundle` after adding packages with `npm install <package>`.",
+  "dependencies": {},
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "smoke": "node scripts/smoke.cjs",
+    "bundle": "node bundle.js",
+    "export": "node scripts/export-public.cjs"
+  }
+}

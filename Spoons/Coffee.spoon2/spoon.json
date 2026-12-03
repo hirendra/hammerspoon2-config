@@ -1,0 +1,8 @@
+{
+  "name": "Coffee",
+  "author": "necrom4; Hammerspoon 2 port by Hiren",
+  "version": "2.0.1",
+  "description": "Keep the Mac awake from the menubar, indefinitely or for a set duration.",
+  "homepage": "https://github.com/necrom4/Coffee.spoon",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

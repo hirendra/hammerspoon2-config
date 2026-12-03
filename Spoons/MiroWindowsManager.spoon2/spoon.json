@@ -1,0 +1,8 @@
+{
+  "name": "MiroWindowsManager",
+  "author": "Miro Mannino <miro.mannino@gmail.com>; Hammerspoon 2 port",
+  "version": "2.0.1",
+  "description": "Snap windows to halves, thirds and two-thirds on Hyper+arrows, with a centred-square cycle on Hyper+F.",
+  "homepage": "https://github.com/miromannino/miro-windows-management",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

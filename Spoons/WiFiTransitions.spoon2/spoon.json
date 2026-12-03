@@ -1,0 +1,8 @@
+{
+  "name": "WiFiTransitions",
+  "author": "Diego Zamboni <diego@zzamboni.org>; Hammerspoon 2 port",
+  "version": "2.0.1",
+  "description": "Run an action on every Wi-Fi SSID change, including disconnection. The caller decides what a transition does.",
+  "homepage": "https://github.com/Hammerspoon/Spoons",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}

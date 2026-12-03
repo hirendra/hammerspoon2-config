@@ -1,0 +1,8 @@
+{
+  "name": "KSheet",
+  "author": "ashfinal <ashfinal@gmail.com>; Hammerspoon 2 port",
+  "version": "2.1.0",
+  "description": "Alt+S shows the frontmost application's menu-bar keyboard shortcuts in a sheet.",
+  "homepage": "https://github.com/Hammerspoon/Spoons",
+  "license": "MIT - https://opensource.org/licenses/MIT"
+}
