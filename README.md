@@ -73,6 +73,12 @@ stay off; nothing else is affected.
 
 ## Status
 
+The repository is public at
+[github.com/hirendra/hammerspoon2-config](https://github.com/hirendra/hammerspoon2-config).
+It is published from a private working copy, with the personal settings left out, and
+each release replaces its contents. Issues and suggestions are welcome; pull requests
+can't be merged as they are, but a change they propose can be carried over by hand.
+
 This is a working personal setup, used daily, not a packaged product. Hammerspoon 2
-itself is in beta (tested here on 1.0.0-beta.4), and its APIs still change between
+itself is in beta (tested here on 1.0.0-beta.5), and its APIs still change between
 releases.

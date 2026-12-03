@@ -1,6 +1,6 @@
 {
   "name": "hammerspoon2-config",
-  "version": "1.25.3",
+  "version": "1.25.4",
   "private": true,
   "description": "Personal Hammerspoon 2 configuration. Symlinked from ~/.config/Hammerspoon2. Run `npm test` for the config suite and `npm run bundle` after adding packages with `npm install <package>`.",
   "dependencies": {},

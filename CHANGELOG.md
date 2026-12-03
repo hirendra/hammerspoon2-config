@@ -3,6 +3,11 @@
 Each version is a git tag. New features bump the minor version; fixes and removals
 bump the patch.
 
+## 1.25.4 — 2026-12-03
+
+- The README says the repository is public, how it is published, and that it is
+  tested on Hammerspoon 2 1.0.0-beta.5.
+
 ## 1.25.3 — 2026-12-03
 
 - Tests and the test settings use made-up device and site names instead of real ones.
