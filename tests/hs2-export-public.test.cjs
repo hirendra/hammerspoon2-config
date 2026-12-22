@@ -16,6 +16,11 @@ test('private blocks are removed, inline and across lines', () => {
   assert.equal(stripPrivate('a <!-- private -->secret<!-- /private --> b\n'), 'a b\n');
   assert.equal(stripPrivate('one\n<!-- private -->\n| [TODO](TODO.md) |\n<!-- /private -->\ntwo\n'), 'one\ntwo\n');
   assert.equal(stripPrivate('no markers\n'), 'no markers\n');
+  // A marker quoted in backticks is text about markers, not a marker: an earlier
+  // export took the CHANGELOG's quoted one for real and dropped 29 versions.
+  const quoted = 'It removes `<!-- private -->` blocks.\nmiddle\nend.<!-- private --> secret<!-- /private -->\n';
+  assert.equal(stripPrivate(quoted), 'It removes `<!-- private -->` blocks.\nmiddle\nend.\n');
+  assert.equal(stripPrivate('between `<!-- private -->` and\n`<!-- /private -->` lines\n'), 'between `<!-- private -->` and\n`<!-- /private -->` lines\n');
 });
 
 test('private blocks in code are removed as whole lines, keeping the code around them', () => {

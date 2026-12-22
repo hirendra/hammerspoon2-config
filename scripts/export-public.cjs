@@ -30,10 +30,16 @@ const EXCLUDE = ['config/user.js', 'CLAUDE.md', 'docs/TODO.md', 'docs/MIGRATION.
 //   Markdown: `<!-- private -->…<!-- /private -->`, whole lines or inside a line. Both
 //             comments render as nothing, so the private copy reads normally.
 //   Code:     whole lines from one starting `// <private>` to one starting `// </private>`.
+// A marker inside backticks (`<!-- private -->`) is text about markers and is kept.
+const OPEN = '(?<!`)<!-- private -->(?!`)';
+const CLOSE = '(?<!`)<!-- \\/private -->(?!`)';
+const WHOLE_LINES = new RegExp(`^[ \\t]*${OPEN}[\\s\\S]*?${CLOSE}[ \\t]*\\n`, 'gm');
+const IN_LINE = new RegExp(` ?${OPEN}[\\s\\S]*?${CLOSE}`, 'g');
+
 function stripPrivate(text) {
   return text
-    .replace(/^[ \t]*<!-- private -->[\s\S]*?<!-- \/private -->[ \t]*\n/gm, '') // whole lines
-    .replace(/ ?<!-- private -->[\s\S]*?<!-- \/private -->/g, '')                 // inside a line
+    .replace(WHOLE_LINES, '')
+    .replace(IN_LINE, '')
     .replace(/\n{3,}/g, '\n\n');
 }
 

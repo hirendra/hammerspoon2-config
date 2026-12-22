@@ -41,7 +41,7 @@ test('a load that stopped partway fails, naming what is missing', () => {
   report.startupLogo = null;
   const { failures } = evaluate(report, ['alt+s', 'f19']);
   assert.match(failures[0], /did not reach its last line/);
-  assert.ok(failures.some(f => /^missing \(25\): hotkeyCheatsheet, markdownMode, /.test(f)), 'controllers are grouped on one line');
+  assert.ok(failures.some(f => /^missing \(26\): hotkeyCheatsheet, markdownMode, /.test(f)), 'controllers are grouped on one line');
   assert.ok(failures.includes('hotkeys missing (2): alt+s  f19'), 'hotkeys are grouped on one line');
   assert.ok(failures.some(f => /startup logo did not show/.test(f)));
 });

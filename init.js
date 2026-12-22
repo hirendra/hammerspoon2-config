@@ -219,6 +219,14 @@ globalThis.browserTabs = startController("browser tabs", "Super+T", () =>
     browsers: (require("./config/index.js").browserTabs || {}).browsers,
   }));
 
+// Super+K: show the keys you press at the bottom left of the screen, for recordings
+// (modules/key-display.js). The Actions grid's `keyDisplay` card toggles it too.
+globalThis.keyDisplay = startController("key display", "Super+K", () =>
+  require("./modules/key-display.js").createKeyDisplay({
+    hs, mods: SUPER, key: "k", chord: "Super+K", checkChord: assertChordFree,
+    labels: require("./grids/apps-launchers.js").helpLabels(),
+  }));
+
 // Hyper+`: dismiss every notification on screen, through Notification Center's
 // Accessibility tree (modules/notifications.js).
 globalThis.notificationClearer = startController("clear notifications", "Hyper+`", () =>

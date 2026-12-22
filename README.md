@@ -29,6 +29,8 @@ your own apps.*
   and the same targets work from `hammerspoon2://jumpto?target=…` (Talon, Stream Deck).
 - **Browser tabs.** Super+T lists every open Chrome and Safari tab; type a few letters
   of the title or address and press Return to switch to it.
+- **Show keys.** Super+K puts the keys you press on screen for recordings, chords by
+  name (Hyper+B · Chrome); press it again to hide them.
 - **Clipboard history.** Super+V shows recent copies, text and images, as a grid with
   a letter per entry; the letter copies that entry again, and `0` clears the history.
 - **Help.** Tap Caps Lock on its own for a cheat sheet of every chord; Alt+S lists

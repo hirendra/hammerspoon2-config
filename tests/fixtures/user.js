@@ -148,7 +148,7 @@ module.exports = ({ home }) => ({
   //   url: '…'                  open a URL, e.g. a kmtrigger:// Keyboard Maestro macro
   //   builtin: '<id>'           one of hookmarkCopy, hookmarkHook, music, caffeinate,
   //                             folders, exportShortcuts, jumpTo, lockScreen,
-  //                             vpnToggle, reload
+  //                             vpnToggle, reload, keyDisplay
   // `icon`: 'phosphor:<name>', 'image:/path.png', 'bundle:<id>' or an app path.
   actionsGrid: [
     [
@@ -170,6 +170,7 @@ module.exports = ({ home }) => ({
       { key: 'r', name: 'Espanso Restart', icon: '/Applications/Espanso.app', command: ['/opt/homebrew/bin/espanso', 'restart'] },
     ],
     [
+      { key: 'k', name: 'Show Keys', icon: 'phosphor:keyboard-fill', builtin: 'keyDisplay' },
       { key: 's', name: 'Scrolling Screen Capture', icon: '/Applications/Setapp/CleanShot X.app', url: 'kmtrigger://macro=Scrolling%20Capture' },
       { key: 't', name: 'Toggle BTT Widgets', icon: '/Applications/Setapp/BetterTouchTool.app', script: `${home}/scripts/btt_toggle_widgets.sh` },
       { key: 'v', name: 'VPN Connect/Disconnect', icon: '/Applications/FortiClient.app', builtin: 'vpnToggle' },

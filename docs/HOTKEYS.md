@@ -31,6 +31,7 @@ opens with its chord; press a card's key to run it, or Escape to close.
 | Alt+V | Types the clipboard's text as keystrokes (for fields that block paste); never recorded in the history |
 | Super+B | Battery gauges: this Mac, each live Bluetooth device (AirPods and case on separate cards), and the last level of devices not connected now, dimmed; Escape closes. Live devices at or under 20% also notify on their own |
 | Super+T | Browser tabs: search every open Chrome and Safari tab (words in any order, fuzzy) and switch to one. Right-click a row to copy its address or a Markdown link, or close the tab |
+| Super+K | Show keys: the keys you press appear at the bottom left of the screen, for recordings. Chords show what they do (Hyper+B · Chrome); typing runs together on one line. Press again to hide. Also Hyper+A, K |
 | Super+V | Clipboard history grid: a letter per entry, newest first, pastes it into the front app (`pasteOnSelect`); `0` clears all |
 | Alt+M | Markdown mode: format the selected text (bold, italic, strike, code, link, heading, quote, code block) |
 | Alt+S | The front app's menu shortcuts |

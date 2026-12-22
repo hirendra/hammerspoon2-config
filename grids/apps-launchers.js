@@ -80,6 +80,7 @@ const HELP_OTHER = [
     ["Super+V Clipboard", [`${SUPER}+v`], "super", "doc.on.clipboard.fill", "doc.on.clipboard"],
     ["Super+B Battery levels", [`${SUPER}+b`], "super", "battery.100percent.bolt", "battery.100"],
     ["Super+T Browser tabs", [`${SUPER}+t`], "super", "magnifyingglass.circle.fill", "magnifyingglass"],
+    ["Super+K Show keys", [`${SUPER}+k`], "super", "keyboard.badge.eye", "keyboard"],
     ["Cmd+Ctrl+\u2190/\u2192 Window to next screen", ["cmd+ctrl+left", "cmd+ctrl+right"], "window", "rectangle.portrait.and.arrow.right", "arrow.right.square"],
   ],
   [
@@ -134,4 +135,18 @@ function createHelpCheatsheet(gridCraft, gridConfig, injectedHs) {
   // v1's Hyper+Q was removed at the user's request on November 16, 2026.
   return api.Grid.new(null, null, rows, "Keyboard Shortcuts", config);
 }
-module.exports = { createExtraApps, createHelpCheatsheet, helpChords };
+// What each chord does, for the key display (modules/key-display.js): the Help grid's
+// own labels, keyed like helpChords(), without the chord name the card starts with.
+function helpLabels() {
+  const labels = new Map();
+  for (const [key, description] of HELP_HYPER) labels.set(`${HYPER}+${key}`, description);
+  for (const app of apps.primary) labels.set(`${HYPER}+${app.key}`, app.name);
+  for (const [description, chords] of HELP_OTHER.flat()) {
+    const what = description.replace(/^(\S*\+\S*|F\d+)\s+/, "");
+    for (const chord of chords) labels.set(chord, what);
+  }
+  labels.set("f19", "Help");
+  return labels;
+}
+
+module.exports = { createExtraApps, createHelpCheatsheet, helpChords, helpLabels };

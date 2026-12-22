@@ -161,6 +161,12 @@ function createActionsGrid({ GridCraft, gridConfig, musicApp, jumpActions, coffe
       try { return require('../modules/system.js').vpnToggle(); }
       catch (error) { notify(`VPN toggle failed: ${String(error)}`); return false; }
     }),
+    // Super+K's key display (modules/key-display.js), started by init.js.
+    keyDisplay: card => action(card.key, card.name, icon(card.icon), () => {
+      const display = globalThis.keyDisplay;
+      if (!display) { notify('Key display is not running; the console says why'); return false; }
+      return display.toggle();
+    }),
     reload: card => action(card.key, card.name, icon(card.icon), () => {
       if (!hs || !hs.timer || typeof hs.timer.doAfter !== 'function' || typeof hs.reload !== 'function') {
         notify('Hammerspoon 2 reload APIs are unavailable');

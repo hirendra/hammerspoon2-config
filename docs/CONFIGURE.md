@@ -138,6 +138,7 @@ Hyper+A, given row by row as an array of arrays. Each card has a `key`, a `name`
 | `exportShortcuts` | Export the known grids as an HTML page |
 | `lockScreen` | Lock the screen |
 | `vpnToggle` | Connect or disconnect the VPN |
+| `keyDisplay` | Show or hide the keys you press (Super+K) |
 | `reload` | Reload Hammerspoon 2 |
 
 ## Notes grid: `notesGrid`

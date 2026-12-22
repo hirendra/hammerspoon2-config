@@ -103,7 +103,7 @@ module.exports = ({ home }) => ({
   //   url: '…'                  open a URL, e.g. a kmtrigger:// Keyboard Maestro macro
   //   builtin: '<id>'           one of hookmarkCopy, hookmarkHook, music, caffeinate,
   //                             folders, exportShortcuts, jumpTo, lockScreen,
-  //                             vpnToggle, reload
+  //                             vpnToggle, reload, keyDisplay
   // `icon`: 'phosphor:<name>', 'image:/path.png', 'bundle:<id>' or an app path.
   actionsGrid: [
     [
@@ -116,6 +116,7 @@ module.exports = ({ home }) => ({
       { key: 'd', name: 'Change Desktop', icon: 'phosphor:desktop-duotone', script: `${home}/scripts/set_random_desktop.sh` },
       { key: 'h', name: 'Export Shortcuts HTML (Partial)', icon: 'phosphor:file-html', builtin: 'exportShortcuts' },
       { key: 'l', name: 'Lock Screen', icon: 'phosphor:lock', builtin: 'lockScreen' },
+      { key: 'k', name: 'Show Keys', icon: 'phosphor:keyboard-fill', builtin: 'keyDisplay' },
       { key: 'x', name: 'Hammerspoon reload', icon: '/Applications/Hammerspoon 2.app', builtin: 'reload' },
     ],
   ],

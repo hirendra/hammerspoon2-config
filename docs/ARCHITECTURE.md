@@ -137,7 +137,8 @@ removing a chord, run `--update` and commit the snapshot.
 
 This repository is published from a private one with `npm run export`
 (`scripts/export-public.cjs`). The export takes a committed version and leaves out
-your settings and private notes; Markdown between ``, and code lines from `// <private>` to `// </private>`, are removed
+your settings and private notes; Markdown between `<!-- private -->` and
+`<!-- /private -->`, and code lines from `// <private>` to `// </private>`, are removed
 too. `publicExport` in `config/user.js` names more files to leave out (`exclude`) and
 words no published file may contain, in any letter case (`privateWords`). It then checks the result and commits it to a
 clone of the public repository as "Sync <version>":

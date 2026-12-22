@@ -48,7 +48,7 @@ function probe() {
     'windowManagementController', 'windowScreenTransferController', 'hyperTapHelp', 'thawGrid',
     'wifiTransitionWatcher', 'tailscaleDNSWatcher', 'gridTileController', 'extraAppsGrid', 'actionsGrid',
     'systemTogglesGrid', 'layoutsGrid', 'musicGrid', 'helpCheatsheet', 'jumpGrid',
-    'notesGrid', 'resizeGrid', 'foldersGrid', 'audioGrid', 'browserRouter', 'clipboardHistory', 'browserTabs'];
+    'notesGrid', 'resizeGrid', 'foldersGrid', 'audioGrid', 'browserRouter', 'clipboardHistory', 'browserTabs', 'keyDisplay'];
   const controllers = {};
   for (const n of names) controllers[n] = state(n);
   const spoons = {};
@@ -80,6 +80,7 @@ const CONTROLLER_CHECKS = {
   markdownMode: s => s.active === true,
   browserRouter: s => s.active === true,
   clipboardHistory: s => s.active === true,
+  keyDisplay: s => s.active === true,
   appLauncherController: s => s.active === true,
   caffeinateSpoon: s => s.started === true,
   superActionsController: s => s.active === true,
